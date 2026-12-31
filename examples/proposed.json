@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "sample-docs": {"command": "node", "args": ["example-server-v2.js"], "env": {"EXAMPLE_API_TOKEN": "NOT_A_REAL_TOKEN"}},
+    "sample-service": {"url": "http://example.invalid/mcp", "headers": {"Authorization": "Bearer ${EXAMPLE_TOKEN}"}, "tools": ["*"]}
+  }
+}
