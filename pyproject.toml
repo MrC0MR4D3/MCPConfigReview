@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-config-review"
+version = "0.1.0"
+description = "Offline MCP configuration change review with value-free reports"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["mcp", "model-context-protocol", "ai-security", "configuration-review"]
+[project.scripts]
+mcp-config-review = "mcp_config_review.__main__:main"
+[tool.setuptools.packages.find]
+include = ["mcp_config_review*"]
